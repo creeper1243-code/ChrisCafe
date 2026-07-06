@@ -1,3 +1,7 @@
+html {
+    scroll-behavior: smooth;
+}
+
 body {
     background-color: #FAEBD7;
     text-align: center;
@@ -29,4 +33,21 @@ img {
     text-decoration: none;
     color: #2e2e2e;
     font-size: 20px;
+}
+
+.menu-item {
+    margin: 20px;
+    font-size: 23px;
+    text-decoration: none;
+    color: #2e2e2e;
+    border: 1px solid #c65d5d;
+    width: 150px;
+    display: inline-block;
+    padding: 10px;
+    border-radius: 45px;
+    box-shadow: 3px 5px 3px 1px indianred;
+}
+.menu-item:hover {
+    background-color: rgb(223, 0, 0);
+    box-shadow: 5px 7px 5px 2px #5a0000
 }
